@@ -3,7 +3,7 @@ title: Raspberry Pi
 permalink: /Raspberry_Pi/
 ---
 
-[right](/File:Pi2B1.jpeg "wikilink")
+[right](/hklein/agocontrol/wiki/File:Pi2B1.jpeg "wikilink")
 
 Installation with readymade images
 ==================================

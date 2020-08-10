@@ -28,7 +28,7 @@ Logical level addressing on the KNX side works with group addresses
 
 A possible tree in ETS could look like this:
 
-[<File:ETS-GA-structure.png>](/File:ETS-GA-structure.png "wikilink")
+[<File:ETS-GA-structure.png>](/hklein/agocontrol/wiki/File:ETS-GA-structure.png "wikilink")
 
 In this example we're using the main (first) part of the GA for the room
 and the second part for identifying the type (lighting, shutters,

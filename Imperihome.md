@@ -34,7 +34,7 @@ sign
 `domainname=agocontrol`
 
 Set up user/password access, as per
-[BasicSecurityforWebAccess](/BasicSecurityforWebAccess "wikilink")
+[BasicSecurityforWebAccess](/hklein/agocontrol/wiki/BasicSecurityforWebAccess "wikilink")
 
 Configure in the app, add your system as "ImperiHome Standard System"
 

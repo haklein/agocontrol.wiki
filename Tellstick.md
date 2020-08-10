@@ -3,7 +3,7 @@ title: Tellstick
 permalink: /Tellstick/
 ---
 
-[400px\|thumb\|right](/File:TellstickDuo.jpeg "wikilink")
+[400px\|thumb\|right](/hklein/agocontrol/wiki/File:TellstickDuo.jpeg "wikilink")
 
 Overview
 --------
@@ -13,10 +13,10 @@ There are currently four models of
 
 -   Tellstick
 -   Tellstick Duo
--   [Tellstick Net](/Tellstick_Net "wikilink")
+-   [Tellstick Net](/hklein/agocontrol/wiki/Tellstick_Net "wikilink")
 -   Tellstick ZNet Lite
 
-All versions support [433 MHz trancievers](/433MHz "wikilink"), ZNet
+All versions support [433 MHz trancievers](/hklein/agocontrol/wiki/433MHz "wikilink"), ZNet
 Lite also support ZWave.
 
 Agocontrol support is tested for the first three versions.
@@ -48,7 +48,7 @@ To install telldus-core, do
 
 There's no binary distribution for the armht CPU architecture, but it's
 quite simple to install from source.[Raspberry Pi Tellstick
-instruction](/Raspberry_Pi_Tellstick "wikilink")
+instruction](/hklein/agocontrol/wiki/Raspberry_Pi_Tellstick "wikilink")
 
 For the Raspberry Pi 2 (armhf), you can go ahead with the "normal"
 installation as decribed above, no compilation from source needed.

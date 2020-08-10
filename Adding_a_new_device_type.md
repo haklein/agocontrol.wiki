@@ -130,7 +130,7 @@ Device driver
 
 Finally, a device driver that uses the new device type. This is a plain
 vanilla task as outlined in [Example
-Device](/Example_Device "wikilink").
+Device](/hklein/agocontrol/wiki/Example_Device "wikilink").
 **File name: devices/wake_on_lan/agowake_on_lan.py**
 client.addDevice(deviceId, "computer")
 

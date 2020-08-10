@@ -22,7 +22,7 @@ This example would specify a 1wire device that shows up as serial port:
 
 You also can add a custom UDEV rule to assign a specific name to the
 device - have a look
-**[here](/Ago_control_install_debian_wheezy#add_udev_rules_.28optional.29 "wikilink")**.
+**[here](/hklein/agocontrol/wiki/Ago_control_install_debian_wheezy#add_udev_rules_.28optional.29 "wikilink")**.
 Some devices like the DS1490F don't provide a usbserial port. Use the
 following setting for them:
 

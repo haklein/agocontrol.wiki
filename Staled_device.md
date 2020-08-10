@@ -3,7 +3,7 @@ title: Staled device
 permalink: /Staled_device/
 ---
 
-[Category:Development](/Category:Development "wikilink")
+[Category:Development](/hklein/agocontrol/wiki/Category:Development "wikilink")
 
 Staled device
 =============

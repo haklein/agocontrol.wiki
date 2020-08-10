@@ -79,7 +79,7 @@ usbdevice. via udev rules
 [1](http://wiki.agocontrol.com/index.php/Ago_control_install_debian_wheezy#add_udev_rules_.28optional.29%5Bhttp://wiki.agocontrol.com/index.php/Ago_control_install_debian_wheezy#add_udev_rules_.28optional.29%5D)
 
 Other controllers need different devices, e.g. /dev/ttyAMA0 for
-[Razberry](/Razberry "wikilink")
+[Razberry](/hklein/agocontrol/wiki/Razberry "wikilink")
 
 Include your first device
 -------------------------

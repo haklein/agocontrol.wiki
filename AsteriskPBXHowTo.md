@@ -135,11 +135,11 @@ SIP_ID and UUID:
     exten => s,n(instruct),BackGround(agent-pass)   ; Play some instructions
     exten => s,n,WaitExten                  ; Wait for an extension to be dialed.
 
-    exten => 10,1,System(/opt/agocontrol/bin/messagesend.py -d 00000000-0000-0000-0000-000000000000 -c off)      ; ago control send message
+    exten => 10,1,System(/hklein/agocontrol/wiki/opt/agocontrol/bin/messagesend.py -d 00000000-0000-0000-0000-000000000000 -c off)      ; ago control send message
     exten => 10,n,Playback(agent-loggedoff)
     exten => 10,n,Goto(s,instruct)
 
-    exten => 11,1,System(/opt/agocontrol/bin/messagesend.py -d 00000000-0000-0000-0000-000000000000 -c on)      ; ago control send message
+    exten => 11,1,System(/hklein/agocontrol/wiki/opt/agocontrol/bin/messagesend.py -d 00000000-0000-0000-0000-000000000000 -c on)      ; ago control send message
     exten => 11,n,Playback(agent-loginok)
     exten => 11,n,Goto(s,instruct)
 

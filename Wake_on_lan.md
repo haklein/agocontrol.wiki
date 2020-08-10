@@ -20,12 +20,12 @@ Config example
 `polltime=300`
 
 `[Computers]`
-`        `[`DCErouter`](/DCErouter "wikilink")
+`        `[`DCErouter`](/hklein/agocontrol/wiki/DCErouter "wikilink")
 `        name=DCErouter`
 `        mac=01:14:DD:D1:B9:5D`
 `        host=dcerouter`
 
-`        `[`Test`](/Test "wikilink")
+`        `[`Test`](/hklein/agocontrol/wiki/Test "wikilink")
 `        name=test`
 `        mac=00:01:02:03:04:FF`
 `        host=192.168.1.1`

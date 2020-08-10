@@ -53,7 +53,7 @@ The message method will send an AMQP message to ago control with
     }
 
 This call will fetch the inventory from the
-[Resolver](/Resolver "wikilink"):
+[Resolver](/hklein/agocontrol/wiki/Resolver "wikilink"):
 
      {"jsonrpc" : "2.0",
       "method" : "message",
@@ -66,7 +66,7 @@ This call will fetch the inventory from the
     }
 
 The response format is described in
-[MessageFormat](/MessageFormat "wikilink")
+[MessageFormat](/hklein/agocontrol/wiki/MessageFormat "wikilink")
 
 To send an event also add a "subject" parameter to "params".
 

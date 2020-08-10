@@ -3,7 +3,7 @@ title: CompilingSource
 permalink: /CompilingSource/
 ---
 
-[Category:Development](/Category:Development "wikilink")
+[Category:Development](/hklein/agocontrol/wiki/Category:Development "wikilink")
 
 Raspbian Buster
 ---------------
@@ -38,7 +38,7 @@ tweaking for some platforms like armhf)
 ### Select the proper branch
 
 Stable releases are tagged on master. Development happens on the
-"develop" branch. More details are here: [Git](/Git "wikilink")
+"develop" branch. More details are here: [Git](/hklein/agocontrol/wiki/Git "wikilink")
 
 `cd agocontrol`
 `git checkout develop`
@@ -128,7 +128,7 @@ And install other packages:
 ### Select the proper branch
 
 Stable releases are tagged on master. Development happens on the
-"develop" branch. More details are here: [Git](/Git "wikilink")
+"develop" branch. More details are here: [Git](/hklein/agocontrol/wiki/Git "wikilink")
 
 `git checkout develop`
 
@@ -196,4 +196,4 @@ Debian Jessie as Docker container
 ---------------------------------
 
 You can create a build environment using a Docker container, as
-described [here](/Development_environment "wikilink")
+described [here](/hklein/agocontrol/wiki/Development_environment "wikilink")

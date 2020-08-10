@@ -31,7 +31,7 @@ Agocontrol support
 ==================
 
 You enable the agocontrol support the same way as with other
-[Z-wave](/Zwave_basics "wikilink") hardware.
+[Z-wave](/hklein/agocontrol/wiki/Zwave_basics "wikilink") hardware.
 
 Configuration
 -------------

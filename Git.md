@@ -7,7 +7,7 @@ Account
 =======
 
 To request an account join \#agocontrol-devel on freenode and talk to
-one of the [Core Developers](/Core_Developers "wikilink"). We'll add
+one of the [Core Developers](/hklein/agocontrol/wiki/Core_Developers "wikilink"). We'll add
 self-enrollment soon. If you had an account on the old git, you need to
 go here to reset your password via email (press "[Email password reset
 link](http://agocontrol.com/account/?action=sendtoken)" - this is needed
@@ -106,6 +106,6 @@ Branching
 I'd propose to adopt the branching model explained here:
 <http://nvie.com/posts/a-successful-git-branching-model/>
 
-[<File:GIT_Branching.png>](/File:GIT_Branching.png "wikilink")
+[<File:GIT_Branching.png>](/hklein/agocontrol/wiki/File:GIT_Branching.png "wikilink")
 
 Further discussion pending.

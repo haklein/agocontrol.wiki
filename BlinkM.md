@@ -89,4 +89,4 @@ Raspberry PI wiring a BlinkM
 ----------------------------
 
 [frame\|How to wire a Raspberry PI with a BlinkM RGB
-LED\|left](/File:Raspberry-pi_BlinkM-RGB-LED_wiring.jpg "wikilink")
+LED\|left](/hklein/agocontrol/wiki/File:Raspberry-pi_BlinkM-RGB-LED_wiring.jpg "wikilink")

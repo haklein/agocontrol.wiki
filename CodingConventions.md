@@ -3,7 +3,7 @@ title: CodingConventions
 permalink: /CodingConventions/
 ---
 
-[Category:Development](/Category:Development "wikilink")
+[Category:Development](/hklein/agocontrol/wiki/Category:Development "wikilink")
 
 Coding Conventions
 ==================
