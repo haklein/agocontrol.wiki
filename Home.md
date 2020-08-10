@@ -3,11 +3,10 @@ title: Main Page
 permalink: /Main_Page/
 ---
 
-<div style="float:right">
-__TOC__
+Disclaimer
+----------
 
-</div>
-[<File:ago-control-logo.png>](/haklein/agocontrol/wiki/File:ago-control-logo.png "wikilink")
+These pages have been imported from our old MediaWiki and might require changes. 
 
 What is ago control?
 --------------------
