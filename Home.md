@@ -1,7 +1,4 @@
----
-title: Main Page
-permalink: /Main_Page/
----
+
 
 Disclaimer
 ----------
