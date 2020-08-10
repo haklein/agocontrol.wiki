@@ -59,7 +59,7 @@ Finally, ensure that the service is running:
 
 `root@debian# systemctl status agohumidity.service`
 `agohumidity.service - ago control Weather Device`
-`          Loaded: loaded (/hklein/agocontrol/wiki/lib/systemd/system/agohumidity.service; enabled)`
+`          Loaded: loaded (/haklein/agocontrol/wiki/lib/systemd/system/agohumidity.service; enabled)`
 `          Active: active (running) since Wed, 31 Dec 1969 18:00:26 -0600; 43 years and 9 months ago`
 `        Main PID: 361 (python)`
 `          CGroup: name=systemd:/system/agohumidity.service`

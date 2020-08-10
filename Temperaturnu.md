@@ -44,4 +44,4 @@ agotemperaturenu.pi in /opt/agocontrol/bin
 `chmod +x /opt/agocontrol/binagotemperaturenu.pi`
 
 Enable a service as per [Autostart
-Devices](/hklein/agocontrol/wiki/Autostart_Devices "wikilink")
+Devices](/haklein/agocontrol/wiki/Autostart_Devices "wikilink")

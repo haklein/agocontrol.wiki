@@ -10,12 +10,12 @@ ago control provides an interface device for
 [Asterisk](http://www.asterisk.org). It communicates via the AMI
 (Asterisk Management Interface). It supports the "dial" command and
 announces SIP phones as "phone" device type to the
-[Resolver](/hklein/agocontrol/wiki/Resolver "wikilink").
+[Resolver](/haklein/agocontrol/wiki/Resolver "wikilink").
 
 Configuration
 =============
 
-Add the following to the [config.ini](/hklein/agocontrol/wiki/config.ini "wikilink"):
+Add the following to the [config.ini](/haklein/agocontrol/wiki/config.ini "wikilink"):
 
     [asterisk]
     host=1.2.3.4

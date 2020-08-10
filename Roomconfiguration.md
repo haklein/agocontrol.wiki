@@ -12,7 +12,7 @@ physical location or some other logical grouping. Click on the
 the Room Configuration page. Type a name in the text entry box that says
 'New room name' and click the 'Create Room' button to create a new room:
 
-[800px](/hklein/agocontrol/wiki/File:roomconfiguration.JPG "wikilink")
+[800px](/haklein/agocontrol/wiki/File:roomconfiguration.JPG "wikilink")
 
 The new room is now available and devices can be assigned to the room in
 device configuration.

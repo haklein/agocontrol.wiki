@@ -86,4 +86,4 @@ Goto your device configuration
 You should now see your device(s). Edit the device names and your
 devices will occur on your All my devices dashboard.
 
-[<File:Mopidy_dashboard.png>](/hklein/agocontrol/wiki/File:Mopidy_dashboard.png "wikilink")
+[<File:Mopidy_dashboard.png>](/haklein/agocontrol/wiki/File:Mopidy_dashboard.png "wikilink")

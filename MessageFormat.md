@@ -168,7 +168,7 @@ JSON-RPC Encapsulation
 
 To obtain events through the JSON-RPC interface, the caller must use the
 subscription mechanism and poll the "getevent" method. For more details,
-see [RPC\#subscribe](/hklein/agocontrol/wiki/RPC#subscribe "wikilink")
+see [RPC\#subscribe](/haklein/agocontrol/wiki/RPC#subscribe "wikilink")
 
 Used identifiers
 ================

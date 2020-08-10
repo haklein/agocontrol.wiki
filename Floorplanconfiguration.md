@@ -14,7 +14,7 @@ floorplan name' and click the 'Create Floorplan' button to create a new
 floorplan. You will then see the new floorplan listed with the other
 floorplans:
 
-[800px](/hklein/agocontrol/wiki/File:floorplanconfiguration.JPG "wikilink")
+[800px](/haklein/agocontrol/wiki/File:floorplanconfiguration.JPG "wikilink")
 
 Floorplans can be edited by clicking the pencil icon to the right of the
 floorplan name. You can also delete a floorplan by pressing the 'x'
@@ -30,4 +30,4 @@ the devices available. You can then drag and drop the devices into the
 nine cells to populate it. If you want to remove a entry from the floor
 plan grab the small icon (top left) and drop it on the list:
 
-[800px](/hklein/agocontrol/wiki/File:floorplanpopulate.JPG "wikilink")
+[800px](/haklein/agocontrol/wiki/File:floorplanpopulate.JPG "wikilink")

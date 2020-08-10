@@ -11,7 +11,7 @@ complex actions that can be triggered by events, from the dashboard, or
 from floorplans. Click on the 'Configuration' button on the left menu
 then click on 'Scenarios' to access the Scenarios Configuration page:
 
-[800px](/hklein/agocontrol/wiki/File:scenarioconfiguration.JPG "wikilink")
+[800px](/haklein/agocontrol/wiki/File:scenarioconfiguration.JPG "wikilink")
 
 Click the 'Add Command' button to add as many commands as desired. Type
 a name in the text entry box that says 'New scenario' and click the

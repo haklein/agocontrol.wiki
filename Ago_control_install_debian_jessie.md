@@ -70,12 +70,12 @@ add this as a new line in the "standard log files" area of the
 edit config file (optional)
 ---------------------------
 
-The [System.conf](/hklein/agocontrol/wiki/System.conf "wikilink") file is located here:
+The [System.conf](/haklein/agocontrol/wiki/System.conf "wikilink") file is located here:
 
 `/etc/opt/agocontrol/conf.d/system.conf`
 
 This page lists all available sections:
-[System.conf](/hklein/agocontrol/wiki/System.conf "wikilink")
+[System.conf](/haklein/agocontrol/wiki/System.conf "wikilink")
 
 Update your conf files to use the proper device name:
 
@@ -111,7 +111,7 @@ Final steps
 
 If you do not have additional hardware like Z-Wave or 1-Wire you can
 start the **ago simulator** to simulate some devices:
-[Simulator](/hklein/agocontrol/wiki/Simulator "wikilink")
+[Simulator](/haklein/agocontrol/wiki/Simulator "wikilink")
 
 ### Access the admin interface
 

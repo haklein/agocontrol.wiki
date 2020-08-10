@@ -3,4 +3,4 @@ title: Git Branching
 permalink: /Git_Branching/
 ---
 
-1.  REDIRECT [Git](/hklein/agocontrol/wiki/Git "wikilink")
+1.  REDIRECT [Git](/haklein/agocontrol/wiki/Git "wikilink")

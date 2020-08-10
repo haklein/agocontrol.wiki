@@ -3,7 +3,7 @@ title: Development environment
 permalink: /Development_environment/
 ---
 
-[Category:Development](/hklein/agocontrol/wiki/Category:Development "wikilink")
+[Category:Development](/haklein/agocontrol/wiki/Category:Development "wikilink")
 
 Development environment
 =======================
@@ -14,7 +14,7 @@ Docker container
 Get Docker container description and scripts from [ago
 files](https://github.com/JoakimLindbom/ago) The docker container is a
 Debian Jessie, built based on [Compiling from
-source](/hklein/agocontrol/wiki/CompilingSource "wikilink")
+source](/haklein/agocontrol/wiki/CompilingSource "wikilink")
 
 Place in e.g. /home/docker
 
@@ -43,7 +43,7 @@ Compiling from source
 ### Select the proper branch
 
 Stable releases are tagged on master. Development happens on the
-"develop" branch. More details are here: [Git](/hklein/agocontrol/wiki/Git "wikilink")
+"develop" branch. More details are here: [Git](/haklein/agocontrol/wiki/Git "wikilink")
 
 `cd agocontrol`
 `git checkout develop`

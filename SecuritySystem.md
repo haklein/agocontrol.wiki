@@ -23,7 +23,7 @@ parameter. Usually this command is sent from an action in an event
 handler. This gives endless possibilities, as you can use arbitrary
 criteria in your events.
 
-[<File:Triggerzoneevent.png>](/hklein/agocontrol/wiki/File:Triggerzoneevent.png "wikilink")
+[<File:Triggerzoneevent.png>](/haklein/agocontrol/wiki/File:Triggerzoneevent.png "wikilink")
 
 (Translation: Flur == floor, Tuerkontakt == door contact, Alarmanlage ==
 alarm system)
@@ -41,7 +41,7 @@ movement detector in the foyer to trigger an alarm when we're at home.
 When being away, housemode is set to "armed'. The delay will allow us to
 disarm the system before the alarm sets off when coming home.
 
-[<File:ZoneHousemode.png>](/hklein/agocontrol/wiki/File:ZoneHousemode.png "wikilink")
+[<File:ZoneHousemode.png>](/haklein/agocontrol/wiki/File:ZoneHousemode.png "wikilink")
 
 Triggering
 ==========
@@ -68,4 +68,4 @@ Arming is done by setting a specific housemode which has active zones.
 This can be done with the "sethousemode" command or via the web
 interface:
 
-[<File:Sethousemode.png>](/hklein/agocontrol/wiki/File:Sethousemode.png "wikilink")
+[<File:Sethousemode.png>](/haklein/agocontrol/wiki/File:Sethousemode.png "wikilink")

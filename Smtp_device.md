@@ -3,7 +3,7 @@ title: Smtp device
 permalink: /Smtp_device/
 ---
 
-This page is obsolete, to send messages see [AgoAlert](/hklein/agocontrol/wiki/AgoAlert "wikilink")
+This page is obsolete, to send messages see [AgoAlert](/haklein/agocontrol/wiki/AgoAlert "wikilink")
 ============================================================================
 
 Sending email

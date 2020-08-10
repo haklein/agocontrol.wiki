@@ -14,7 +14,7 @@ Smoke sensors
 
 ### Everspring SF812
 
-[150x150px](/hklein/agocontrol/wiki/File:zwave_sf812.jpg "wikilink")
+[150x150px](/haklein/agocontrol/wiki/File:zwave_sf812.jpg "wikilink")
 
 #### Inclusion
 
@@ -55,7 +55,7 @@ Multisensors
 
 ### Aeon Labs multisensors
 
-[150x150px](/hklein/agocontrol/wiki/File:zwave_aeonlabsmultisensors.jpg "wikilink")
+[150x150px](/haklein/agocontrol/wiki/File:zwave_aeonlabsmultisensors.jpg "wikilink")
 
 #### Inclusion
 
@@ -114,7 +114,7 @@ Power Plug
 
 ### Everspring AN157
 
-[150x150px](/hklein/agocontrol/wiki/File:zwave_an157.jpg "wikilink")
+[150x150px](/haklein/agocontrol/wiki/File:zwave_an157.jpg "wikilink")
 
 #### Inclusion
 
@@ -135,7 +135,7 @@ Alarms
 
 ### FortrezZ SSA2
 
-[150x150px](/hklein/agocontrol/wiki/File:zwave_ssa2.jpg "wikilink")
+[150x150px](/haklein/agocontrol/wiki/File:zwave_ssa2.jpg "wikilink")
 
 #### Inclusion
 
@@ -168,7 +168,7 @@ Misc
 
 ### Everspring UTSE03A \[discontinued product\]
 
-[150x150px](/hklein/agocontrol/wiki/File:zwave_utse03a.jpg "wikilink")
+[150x150px](/haklein/agocontrol/wiki/File:zwave_utse03a.jpg "wikilink")
 
 #### Inclusion
 

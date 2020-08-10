@@ -8,7 +8,7 @@ Basics
 
 ago control uses AMQP as underlying communication protocol. It uses the
 Apache QPID broker to pass messages. The components communicate over a
-topic queue "agocontrol". The [Resolver](/hklein/agocontrol/wiki/Resolver "wikilink") component
+topic queue "agocontrol". The [Resolver](/haklein/agocontrol/wiki/Resolver "wikilink") component
 tracks device announcement events to build an inventory. It also
 enriches the inventory with devicename and room information and provides
 the device schema. This can be used by user interfaces as it defines the
@@ -25,7 +25,7 @@ Configuration
 =============
 
 The global configuration is set in the
-[System.conf](/hklein/agocontrol/wiki/System.conf "wikilink") file residing in
+[System.conf](/haklein/agocontrol/wiki/System.conf "wikilink") file residing in
 /etc/opt/agocontrol/conf.d/. Here you can specify an installation uuid,
 the host, username and password for the broker configuration. Settings
 for other devices are in device specific conf files located in the same
@@ -45,4 +45,4 @@ What next?
 ==========
 
 Now connect to the ago control administration interface. You can get
-more information here: [AgoAdmin](/hklein/agocontrol/wiki/AgoAdmin "wikilink")
+more information here: [AgoAdmin](/haklein/agocontrol/wiki/AgoAdmin "wikilink")

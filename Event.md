@@ -16,7 +16,7 @@ specify multiple criteria based on the event parameters. Some examples:
 ...
 
 You can specify a single action for each event handler. To trigger
-multiple actions, create a [scenario](/hklein/agocontrol/wiki/Scenario "wikilink").
+multiple actions, create a [scenario](/haklein/agocontrol/wiki/Scenario "wikilink").
 
 Example
 -------

@@ -171,7 +171,7 @@ script, this context is cleared.
 
 This example prints ago_persistentvar value each minutes
 
-[<File:Blockly_variable.jpg>](/hklein/agocontrol/wiki/File:Blockly_variable.jpg "wikilink")
+[<File:Blockly_variable.jpg>](/haklein/agocontrol/wiki/File:Blockly_variable.jpg "wikilink")
 
 Examples
 --------
@@ -186,14 +186,14 @@ Every Monday 01.37 send an email, with temperature + distance
 measurement to an email address
 
 [<File:Blockly>
-TempDistance2Email.png](/hklein/agocontrol/wiki/File:Blockly_TempDistance2Email.png "wikilink")
+TempDistance2Email.png](/haklein/agocontrol/wiki/File:Blockly_TempDistance2Email.png "wikilink")
 
 ### Example 2
 
 If today is an odd number day of the month, at 7pm turn on a switch for
 an hour then switches it off and turns another one on for another hour.
 
-[<File:Blockly> Irrigation.png](/hklein/agocontrol/wiki/File:Blockly_Irrigation.png "wikilink")
+[<File:Blockly> Irrigation.png](/haklein/agocontrol/wiki/File:Blockly_Irrigation.png "wikilink")
 
 ### Example 3
 
@@ -205,12 +205,12 @@ your variable, then the variable value will be remembered outside from
 your blockly script. With credit to Tang The textbox is combined with
 the temperature device property value and this provides the actual
 temperature to be included in the message
-[<File:Send_alert_only_once.PNG>](/hklein/agocontrol/wiki/File:Send_alert_only_once.PNG "wikilink")
+[<File:Send_alert_only_once.PNG>](/haklein/agocontrol/wiki/File:Send_alert_only_once.PNG "wikilink")
 
 ### Example 4
 
 When sunset switch on the lamp, and switch it off when it's bedtime
-[<File:Sunset_action_until_bedtime.png>](/hklein/agocontrol/wiki/File:Sunset_action_until_bedtime.png "wikilink")
+[<File:Sunset_action_until_bedtime.png>](/haklein/agocontrol/wiki/File:Sunset_action_until_bedtime.png "wikilink")
 
 More examples in the forum
 --------------------------

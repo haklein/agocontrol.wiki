@@ -13,7 +13,7 @@ specify the Action to take if the criteria is satisfied. Type a name in
 the text entry box that says 'New event' and click the 'Create Scenario'
 button to create a new scenario:
 
-[800px](/hklein/agocontrol/wiki/File:eventconfiguration.JPG "wikilink")
+[800px](/haklein/agocontrol/wiki/File:eventconfiguration.JPG "wikilink")
 
 The new event is now available and the action will be acted upon
 whenever the criteria is satisfied.
